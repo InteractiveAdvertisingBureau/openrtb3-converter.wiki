@@ -18,7 +18,7 @@ catch (OpenRtbException | ConfigurationException e) {
 
 Configs are for controlling different conversion settings at request or response level. Some use cases covered include option to set the native request/response format, switching validations on or off
 
-## Sample Config -
+## Sample Config
 
 ```json
 {
