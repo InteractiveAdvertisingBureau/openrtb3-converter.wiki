@@ -132,7 +132,7 @@ OpenRtbConverter openRtbConverter = new OpenRtbConverter(config);
 
 This class is thread-safe, a single object can be used for the entire application across multiple threads.
 
-### Convert - 
+### Convert
 ```java
 // input and output json examples to be added for this section
 ```
@@ -258,7 +258,7 @@ public <U, V> V enhance(U source, V target, Class<U> sourceClass, Class<V> targe
  ConfigurationException, OpenRtbConverterException;
 ```
 
-## Overriding Config -
+## Overriding Config
 
 Apart from the global config provided as the time of instantiating OpenRtbConverter object you can also provide a request scope config which overrides the provided fields for the global config. The scope of this config would only be for that particular request. This is passed as parameter in convert and enhance the functions of OpenRtbConverter.
 
@@ -306,7 +306,7 @@ Effective config for this request -
 }
 ```
 
-## Overriding Converters - 
+## Overriding Converters
 
 Converter Interface - This interface is where the actual mappings happen. The target objects are created in the map function and all the mappings from source to target are performed in the enhance function.
 The OpenRtb 2.4 and 2.3 mappings are provided out of the box by the library using overriding converter feature of the library.
