@@ -1,5 +1,3 @@
-Using the library
-
 # Getting Started
 
 ```java
@@ -83,7 +81,7 @@ Config config = new Config(oldConfig);
 ```
 
 ### Create Config from Json
-From String
+*** From String ***
 
 ```java
 String stringContent = …;
@@ -102,7 +100,7 @@ Config config = Config.fromJson(reader);
 ```
 
 ### Create config from YAML
-YAML string
+*** From YAML string ***
 
 ```java
 String yamlString = …;
@@ -123,7 +121,7 @@ Reader reader = …;
 Config config = Config.fromYaml(reader);
 ```
 
-## OpenRtbConverter -
+## OpenRtbConverter
 
 Driver class interfacing the library. Instantiated with config.
 
@@ -134,8 +132,10 @@ OpenRtbConverter openRtbConverter = new OpenRtbConverter(config);
 
 This class is thread-safe, a single object can be used for the entire application across multiple threads.
 
-### Convert - // input and output json examples to be added for this section
-
+### Convert - 
+```java
+// input and output json examples to be added for this section
+```
 
 S.no
 Parameters 
@@ -177,7 +177,7 @@ Map<Conversion, Converter>
 NA
 
 
-Overloaded functions -
+*** Overloaded functions ***
 ```java
 public  <U, V> V convert(Config overridingConfig, U source, Class<U> sourceClass, Class<V> targetClass) throws ConfigurationException, OpenRtbConverterException;
 public  <U, V> V convert(Config overridingConfig, U source, Class<U> sourceClass, Class<V>
@@ -192,8 +192,10 @@ public <U, V> V convert(U source, Class<U> sourceClass, Class<V> targetClass) th
 
 Converts any object from 2.5 to 3.0 or vice versa. This conversion not only covers the root level objects like converting OpenRtb.class to BidRequest.class but can also convert any internal object as well. Eg. Item.class object to Imp.class object.
 
-3.2) Enhance - // input and output json examples to be added for this section
-
+### Enhance 
+```java
+// input and output json examples to be added for this section
+```
 Updates the target object with the values of the source object those values of target object which are not related to the source object won’t get touched. Enhances any object from 2.x to 3.0 or vice versa. This enhancement not only covers the root level objects like enhancing OpenRtb.class to BidRequest.class can also enhances any internal object as well. Eg. Item.class object to Imp.class object.
 
 
@@ -243,7 +245,7 @@ Map<Conversion, Converter>
 NA
 
 
-Overloaded functions -
+*** Overloaded functions ***
 ```java
 public  <U, V> V enhance(Config overridingConfig, U source, V target, Class<U> sourceClass, Class<V> targetClass) throws ConfigurationException, OpenRtbConverterException;
 public  <U, V> V enhance(Config overridingConfig, U source, V target, Class<U> sourceClass, Class<V>
@@ -256,7 +258,7 @@ public <U, V> V enhance(U source, V target, Class<U> sourceClass, Class<V> targe
  ConfigurationException, OpenRtbConverterException;
 ```
 
-4.) Overriding Config -
+## Overriding Config -
 
 Apart from the global config provided as the time of instantiating OpenRtbConverter object you can also provide a request scope config which overrides the provided fields for the global config. The scope of this config would only be for that particular request. This is passed as parameter in convert and enhance the functions of OpenRtbConverter.
 
@@ -267,7 +269,6 @@ public  <U, V> V enhance(Config overridingConfig, U source, V target, Class<U> s
 ```
 
 Eg. - 
-
 
 Global config -
 ```json
@@ -305,7 +306,7 @@ Effective config for this request -
 }
 ```
 
-5.) Overriding Converters - 
+## Overriding Converters - 
 
 Converter Interface - This interface is where the actual mappings happen. The target objects are created in the map function and all the mappings from source to target are performed in the enhance function.
 The OpenRtb 2.4 and 2.3 mappings are provided out of the box by the library using overriding converter feature of the library.
