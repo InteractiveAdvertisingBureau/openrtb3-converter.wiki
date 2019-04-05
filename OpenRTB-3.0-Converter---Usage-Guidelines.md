@@ -243,7 +243,7 @@ NA
 
 
 Overloaded functions -
-
+```java
 public  <U, V> V enhance(Config overridingConfig, U source, V target, Class<U> sourceClass, Class<V> targetClass) throws ConfigurationException, OpenRtbConverterException;
 public  <U, V> V enhance(Config overridingConfig, U source, V target, Class<U> sourceClass, Class<V>
 targetClass, Map<Conversion, Converter> overridingMap) throws ConfigurationException,
@@ -253,21 +253,23 @@ targetClass, Map<Conversion, Converter> overridingMap) throws ConfigurationExcep
 OpenRtbConverterException;
 public <U, V> V enhance(U source, V target, Class<U> sourceClass, Class<V> targetClass) throws
  ConfigurationException, OpenRtbConverterException;
-
+```
 
 4.) Overriding Config -
 
 Apart from the global config provided as the time of instantiating OpenRtbConverter object you can also provide a request scope config which overrides the provided fields for the global config. The scope of this config would only be for that particular request. This is passed as parameter in convert and enhance the functions of OpenRtbConverter.
 
+```java
 public  <U, V> V convert(Config overridingConfig, U source, Class<U> sourceClass, Class<V> targetClass) throws ConfigurationException, OpenRtbConverterException;
 
 public  <U, V> V enhance(Config overridingConfig, U source, V target, Class<U> sourceClass, Class<V> targetClass) throws ConfigurationException, OpenRtbConverterException;
+```
 
 Eg. - 
 
 
 Global config -
-
+```json
 {
   "nativeRequestAsString" : true,
   "nativeResponseAsString" : true,
@@ -278,18 +280,18 @@ Global config -
   "validate" : false,
   "disableCloning" : false
 }
-
+```
 
 Overriding config -
-
+```json
 {
   "nativeRequestAsString" : false,
     "validate" : true,
 }
-
+```
 
 Effective config for this request -
-
+```json
 {
   "nativeRequestAsString" : false,
   "nativeResponseAsString" : true,
@@ -300,6 +302,7 @@ Effective config for this request -
   "validate" : false,
   "disableCloning" : false
 }
+```
 
 5.) Overriding Converters - 
 
@@ -307,6 +310,7 @@ Converter Interface - This interface is where the actual mappings happen. The ta
 The OpenRtb 2.4 and 2.3 mappings are provided out of the box by the library using overriding converter feature of the library.
 For Ortb 2.4 or 2.3 conversions, the user can pass TWO_DOT_FOUR or TWO_DOT_THREE respectively in the openRtbVersion2_XVersion field of overriding configs. In case the user does not provide any openrtb version, the default configs along with overriding converters, if any provided for the request or response, are used.
 
+```java
 public interface Converter<U, V> {
 
  V map(U source, Config config, Provider<Conversion, Converter> converterProvider) throws
@@ -315,7 +319,7 @@ public interface Converter<U, V> {
  void enhance(U source, V target, Config config, Provider<Conversion, Converter>
    converterProvider) throws OpenRtbConverterException;
 }
-
+```
 
 Library allows you to create your own converter implementations for a particular conversion from class A to class B in case an overriding converter is provided in the convert or enhance functions of openRtbConverter then that overrides the default converter provided by the library for that conversion. The scope of overriding converter is limited to that particular request.
 
@@ -325,8 +329,7 @@ Suppose we want to override the conversion of A.class object to B.class  object
 
 Suppose Existing implementation is - 
 
-
-
+```java
 public class AToBConverter implements Converter<A, B> {
 
  @Override
@@ -348,11 +351,11 @@ public class AToBConverter implements Converter<A, B> {
    target.setB2(source.getA2);
  }
 }
-
+```
 
 suppose in our new implementation b2 field of B is set from a3 field of A, so new implementation becomes -
 
-
+```java
 public class NewAToBConverter implements Converter<A, B> {
 
  @Override
@@ -374,14 +377,13 @@ public class NewAToBConverter implements Converter<A, B> {
    target.setB2(source.getA3);
  }
 }
-
+```
 
 To make this converter effective we need to supply it in an overriding map to the conversion or enhance function.
 
+```java
 Map<Conversion, Converter> overridingConverters = new HashMap<>();
-
 overridingConverters.put(new Conversion(A.class, B.class), new NewAToBConverter());
-
 OpenRtbConverter openRtbConverter = …;
-
 openRtbConverter.convert(source, sourceClass, targetClass, overridingConverters);
+```
