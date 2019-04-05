@@ -20,7 +20,7 @@ catch (OpenRtbException | ConfigurationException e) {
 
 Configs are for controlling different conversion settings at request or response level. Some use cases covered include option to set the native request/response format, switching validations on or off
 
-2.1) Sample Config -
+## Sample Config -
 
 ```json
 {
@@ -67,20 +67,25 @@ boolean
 false
 
 
-2.2) Creating Config - 
+## Creating Config
 
-
-Create Via setters -  
+### Create Via setters
+```java
 Config config = new Config();
 config.setNativeRequestAsString(true);
 config.setAdTypeMapping(adTypeMapping);
+```
 
-Create via Constructor through existing config -
+### Create via Constructor through existing config
+```java
 Config oldConfig = …;
 Config config = new Config(oldConfig);
+```
 
-Create Config from Json -
-From String -
+### Create Config from Json
+From String
+
+```java
 String stringContent = …;
 Config config = Config.fromJson(stringContent);
 Create config from input stream Json -
@@ -94,9 +99,12 @@ Config config = Config.fromJson(file);
 Read config object stored in Json format from a reader -
 Reader reader = …;
 Config config = Config.fromJson(reader);
+```
 
-Create config from YAML -
-YAML string-
+### Create config from YAML
+YAML string
+
+```java
 String yamlString = …;
 Config config = Config.fromYaml(yamlString);
 YAML inputstream -
@@ -113,17 +121,20 @@ Config config = Config.fromYaml(url);
 YAML from reader -
 Reader reader = …;
 Config config = Config.fromYaml(reader);
+```
 
-3.0) OpenRtbConverter -
+## OpenRtbConverter -
 
 Driver class interfacing the library. Instantiated with config.
 
+```java
 Config config = …; //explained above
 OpenRtbConverter openRtbConverter = new OpenRtbConverter(config);
+```
 
 This class is thread-safe, a single object can be used for the entire application across multiple threads.
 
-3.1) Convert - // input and output json examples to be added for this section
+### Convert - // input and output json examples to be added for this section
 
 
 S.no
