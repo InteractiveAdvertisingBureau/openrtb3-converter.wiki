@@ -18,7 +18,7 @@ bidRequest.setId(“2”);
 ```java
 //Request class
 
-public class BidRequest {
+public class BidRequest2_X {
 
  public String id;
  public Collection<Imp> imp;
@@ -34,7 +34,7 @@ public class BidRequest {
  public Integer tmax;
  public Source source;
  public Collection<String> bcat;
- public Integer allimps = DEFAULT_ALL_IMPS;
+ public Integer allimps;
  public Collection<String> cur;
  public Collection<String> wlang;
  public Collection<String> bapp;
@@ -51,7 +51,7 @@ public class BidRequest {
 ```java
 //Response class 
 
-public class BidResponse {
+public class BidResponse2_X {
 
  private String id;
  private Collection<SeatBid> seatbid;
@@ -69,10 +69,10 @@ public class BidResponse {
 ```java
 //Openrtb class
 
-public class OpenRTB {
+public class OpenRTB3_X {
  private String ver = "3.0";
- private String domainSpec = "adcom";
- private String domainVer = "1.0";
+ private String domainspec = "adcom";
+ private String domainver = "1.0";
  private Request request;
  private Response response;
 }
@@ -87,7 +87,7 @@ public class Request {
  private Integer test;
  private Integer tmax;
  private Integer at;
- private Collection<String> cur = new ArrayList<String>(){{add("USD");}};
+ private Collection<String> cur;
  private Collection<String> seat;
  private Integer wseat = DEFAULT_WSEAT;
  private String cdata;
