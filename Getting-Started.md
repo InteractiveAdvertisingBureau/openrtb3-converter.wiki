@@ -21,6 +21,6 @@ catch (OpenRtbException | ConfigurationException e) {
 
 ```
 
-Note*: For conversion to/from version 2.3/2.4, please see section: h[link](https://github.com/media-net/openrtb3-converter/wiki/OpenRtb-version-2.3-2.4-support)
+Note*: For conversion to/from version 2.3/2.4, please see section: [link](https://github.com/media-net/openrtb3-converter/wiki/OpenRtb-version-2.3-2.4-support)
 ***
  
