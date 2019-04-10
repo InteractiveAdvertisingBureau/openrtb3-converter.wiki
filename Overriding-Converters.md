@@ -1,4 +1,4 @@
-Converter Interface - This interface is where the actual mappings happen. The target objects are created in the map function and all the mappings from source to target are performed in the enhance function.
+**Converter Interface -** This interface is where the actual mappings happen. The target objects are created in the map function and all the mappings from source to target are performed in the enhance function.
 The OpenRtb 2.4 and 2.3 mappings are provided out of the box by the library using overriding converter feature of the library.
 
 
