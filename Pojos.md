@@ -40,10 +40,6 @@ public class BidRequest2_X {
  public Collection<String> bapp;
  public Regs regs;
  private Map<String, Object> ext;
- private transient Integer gdpr;
- private transient Integer gdprconsent;
- private transient String gdprstring;
- private transient String googleConsents;
 }
 
 ```
