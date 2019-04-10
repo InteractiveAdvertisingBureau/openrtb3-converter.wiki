@@ -19,4 +19,6 @@ targetClass, Map<Conversion, Converter> overridingMap) throws ConfigurationExcep
 OpenRtbConverterException;
 public <U, V> V convert(U source, Class<U> sourceClass, Class<V> targetClass) throws
  ConfigurationException, OpenRtbConverterException;
+public <U, V> String convert(String source, Class<U> sourceClass, Class<V> targetClass) throws
+ ConfigurationException, OpenRtbConverterException; // Stringified Json as source and target in conversion
 ```
