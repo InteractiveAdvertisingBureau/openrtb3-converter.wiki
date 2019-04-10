@@ -10,7 +10,7 @@ try {	// converting openrtb wrapper containing openRtb 3.0 object into 2.5* bidR
 	OpenRTBWrapper3_X openRtbWrapper = openRtbConverter.convert(bidRequest, BidRequest2_X.class, OpenRTBWrapper3_X.class); 
 
 	 // converting openrtb wrapper containing OpenRtb 3.0 object into BidResponse 2.5* object
-	BidResponse bidResponse = openRtbConverter.convert(openRtb, OpenRTBWrapper3_X.class, BidResponse2_X.class);
+	BidResponse2_X bidResponse = openRtbConverter.convert(openRtb, OpenRTBWrapper3_X.class, BidResponse2_X.class);
 	
 // converting 2.5* BidResponse.class object to ipenrtb wrapper containing OpenRtb 3.0 object
 	OpenRTBWrapper3_X openRtb = openRtbConverter.convert(bidResponse, BidResponse2_X.class, OpenRTBWrapper3_X.class); 
