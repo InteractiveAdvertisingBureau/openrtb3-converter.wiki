@@ -13,11 +13,9 @@ public interface Converter<U, V> {
 }
 ```
 
-Library allows you to create your own converter implementations for a particular conversion from class A to class B in case an overriding converter is provided in the convert or enhance functions of openRtbConverter then that overrides the default converter provided by the library for that conversion. The scope of overriding converter is limited to that particular request.
+Library allows you to create your own converter implementations for a particular conversion from class A to class B in case an overriding converter is provided in the convert or enhance functions or constructor of openRtbConverter then that overrides the default converter provided by the library for that conversion. In case where overriding converters are passed in convert or enhance methods the scope is limited to that particular request. 
 
 Example Overriding Converter-
-
-Suppose we want to override the conversion of A.class object to B.class  object 
 
 Suppose Existing implementation is - 
 
@@ -80,7 +78,7 @@ To make this converter effective we need to supply it in an overriding map to th
 ```java
 Map<Conversion, Converter> overridingConverters = new HashMap<>();
 
-overridingConverters.put(new Conversion(Link.class, LinkAsset.class), new NewLinkToLinkAssetConverter());
+overridingConverters.put(new Conversion<>(Link.class, LinkAsset.class), new NewLinkToLinkAssetConverter());
 
 OpenRtbConverter openRtbConverter = …;
 
