@@ -12,7 +12,7 @@ try {	// converting openrtb wrapper containing openRtb 3.0 object into 2.5* bidR
 // converting stringified json form of BidRequest 2.5* object into openRtb wrapper containing openRtb 3.0 object
 	String openRtbWrapper = openRtbConverter.convert(bidRequestString, BidRequest2_X.class, OpenRTBWrapper3_X.class); 
 
-	 // converting openrtb wrapper containing OpenRtb 3.0 object into BidResponse 2.5* object
+// converting openrtb wrapper containing OpenRtb 3.0 object into BidResponse 2.5* object
 	BidResponse2_X bidResponse = openRtbConverter.convert(openRtb, OpenRTBWrapper3_X.class, BidResponse2_X.class);
 	
 // converting 2.5* BidResponse.class object to ipenrtb wrapper containing OpenRtb 3.0 object
