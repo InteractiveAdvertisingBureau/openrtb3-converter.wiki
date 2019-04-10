@@ -41,42 +41,49 @@ Config config = new Config(oldConfig);
 ```
 
 ### Create Config from Json
-*** From String ***
 
 ```java
+**From String** 
 String stringContent = …;
 Config config = Config.fromJson(stringContent);
-Create config from input stream Json -
+
+**Create config from input stream Json -**
 InputStream inpStr = …;
 Config config = Config.fromJson(inpStr);
-Read config object stored in JSON format from file - 
+
+**Read config object stored in JSON format from file - **
 File file = …;
 ClassLoader classLoader = …;
 Config config = Config.fromJson(file, classLoader);
 Config config = Config.fromJson(file);
-Read config object stored in Json format from a reader -
+
+**Read config object stored in Json format from a reader -**
 Reader reader = …;
 Config config = Config.fromJson(reader);
 ```
 
 ### Create config from YAML
-*** From YAML string ***
 
 ```java
+**From String-** 
 String yamlString = …;
 Config config = Config.fromYaml(yamlString);
-YAML inputstream -
+
+**YAML inputstream -**
 InputStream inputStream = …;
 Config config = Config.fromYaml(inputStream);
-YAML from file -
+
+**YAML from file -**
 File file = …;
 ClassLoader classLoader = …;
 Config config = Config.fromYaml(file);
 Config config = Config.fromYaml(file, classLoader);
-YAML from Url -
+
+**YAML from Url -**
 URL url = …;
 Config config = Config.fromYaml(url);
-YAML from reader -
+
+**YAML from reader -**
 Reader reader = …;
 Config config = Config.fromYaml(reader);
 ```
