@@ -3,13 +3,13 @@ The convert and enhance apis expect object instances of for and to classes to be
 ```java
 //OpenRTB 3.0 bid request example:
 
-OpenRtb openRtb = new OpenRtb();
+OpenRTB3_X openRtb = new OpenRTB3_X();
 openRtb.setRequest(new Request());
 openRtb.setVer(“3.0”);	
 
 //OpenRTB 2.X bid request example:
 
-BidRequest bidRequest = new BidRequest();
+BidRequest2_X bidRequest = new BidRequest2_X();
 bidRequest.setId(“2”);
 ```
 
