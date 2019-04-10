@@ -85,7 +85,7 @@ public class Request {
  private Integer at;
  private Collection<String> cur;
  private Collection<String> seat;
- private Integer wseat = DEFAULT_WSEAT;
+ private Integer wseat;
  private String cdata;
  private Source source;
  private Collection<Item> item;
@@ -105,7 +105,7 @@ public class Response {
  private Integer nbr;
  private String cur;
  private String cdata;
- private Collection<Seatbid> seatbid = null;
+ private Collection<Seatbid> seatbid;
  private Map<String,Object> ext;
 }
 
