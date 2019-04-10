@@ -3,7 +3,8 @@ Config config = new Config(); // create config object & fill in the necessary fi
 
 OpenRtbConverter openRtbConverter = new OpenRtbConverter(config); // construct the openrtbConverter  object
 
-try {	// converting openrtb wrapper containing openRtb 3.0 object into 2.5* bidRequest object
+try {	
+// converting openrtb wrapper containing openRtb 3.0 object into 2.5* bidRequest object
 	BidRequest2_X bidRequest = openRtbConverter.convert(openRtbWrapper, OpenRTBWrapper3_X.class, BidRequest2_X.class); 
 	
 // converting BidRequest 2.5* object into openRtb wrapper containing openRtb 3.0 object
@@ -18,7 +19,7 @@ try {	// converting openrtb wrapper containing openRtb 3.0 object into 2.5* bidR
 // converting 2.5* BidResponse.class object to ipenrtb wrapper containing OpenRtb 3.0 object
 	OpenRTBWrapper3_X openRtb = openRtbConverter.convert(bidResponse, BidResponse2_X.class, OpenRTBWrapper3_X.class); 
 }
-catch (OpenRtbException | ConfigurationException e) {
+catch (OpenRtbException e) {
 	// do logging or failure fallback stuff
 }
 
