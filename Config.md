@@ -11,7 +11,8 @@ Configs are for controlling different conversion settings at request or response
 		"imp2" : "NATIVE"
   },
   "validate" : false,
-  "disableCloning" : false
+  "disableCloning" : false,
+  "openrtb2_XVersion" : "TWO_DOT_FOUR"
 }
 ```
 
