@@ -1,4 +1,4 @@
-Configs are for controlling different conversion settings at request or response level. Some use cases covered include option to set the native request/response format, switching validations on or off
+Configs are for controlling different conversion settings at request or response level. Some use-cases covered include option to set the native request/response format, switching validations on or off or setting the ad type for each impression.
 
 ## Sample Config
 
