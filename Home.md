@@ -35,8 +35,8 @@ Note*: For conversion to/from version 2.3/2.4, please see section: [link](https:
 #### Sample Request Conversions -
 
 <details><summary> Request 3.0 Json</summary>
-```
 {
+
   "openrtb": {
     "ver": "3.0",
     "domainSpec": "adcom",
