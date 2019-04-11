@@ -1,3 +1,5 @@
+## Getting Started
+
 The below snippet shows how to get started with using the library.
 
 ```java
