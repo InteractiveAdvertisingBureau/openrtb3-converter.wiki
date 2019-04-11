@@ -5,6 +5,6 @@
 * ##### [Config](https://github.com/media-net/openrtb3-converter/wiki/Config)
 * ##### [Enhance Api](https://github.com/media-net/openrtb3-converter/wiki/Enhance-Api)
 * ##### [Convert Api](https://github.com/media-net/openrtb3-converter/wiki/Convert-Api)
-* ##### [OpenRtb-version-2.3-2.4-support](https://github.com/media-net/openrtb3-converter/wiki/OpenRtb-version-2.3-2.4-support)
 * ##### [Overriding Config](https://github.com/media-net/openrtb3-converter/wiki/Overriding-Config)
 * ##### [Overriding Converters](https://github.com/media-net/openrtb3-converter/wiki/Overriding-Converters)
+* ##### [OpenRtb-version-2.3-2.4-support](https://github.com/media-net/openrtb3-converter/wiki/OpenRtb-version-2.3-2.4-support)
