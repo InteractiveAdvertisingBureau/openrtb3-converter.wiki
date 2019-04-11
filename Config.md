@@ -21,8 +21,8 @@ Configs are for controlling different conversion settings at request or response
 | 1    | nativeRequestAsString  | True- Native request field will be converted to string. False - Native request field will be converted to object                    | boolean                                                                                        | TRUE          |
 | 2    | nativeResponseAsString | True - Native response adm will be converted to string. False - Native response will be converted to object              | boolean                                                                                        | TRUE          |
 | 3    | adTypeMapping          | To identify AdType while converting response. This stores the mapping to impressionId/itemId to adType.| AdType (enum) (following values of adType are supported - BANNER, VIDEO, NATIVE, AUDIO) | banner        |
-| 4    | disableCloning         | True - Shallow copy of objects will be saved during conversion. False - Deep copy of objects will be saved during conversion    | boolean                                                                                        | FALSE         |
-| 5    | validate               | True - Source object will be validated against the constraints specified by IAB.False - Source object will not be validated | boolean                       | FALSE         |
+| 4    | disableCloning         | True - Shallow copy of objects will be saved during conversion. False - Deep copy of objects will be saved during conversion.    | boolean                                                                                        | FALSE         |
+| 5    | validate               | True - Source object will be validated against the constraints specified by IAB. False - Source object will not be validated.  | boolean               | FALSE         |
 | 6    | openrtb2_XVersion               | OpenRtb 2_X version used during the conversion   | OpenRtbVersion(enum) (values supported are - TWO_DOT_FIVE, TWO_DOT_FOUR,TWO_DOT_THREE) | TWO_DOT_FIVE |
 
 ## Creating Config
