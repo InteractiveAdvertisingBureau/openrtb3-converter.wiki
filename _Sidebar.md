@@ -1,7 +1,7 @@
 ## Table Of Contents  
 * ##### [Getting Started](https://github.com/media-net/openrtb3-converter/wiki)
 * ##### [POJOs](https://github.com/media-net/openrtb3-converter/wiki/POJOs)
-* ##### [OpenRTB Converter Object](https://github.com/media-net/openrtb3-converter/wiki/OpenRtb-Converter-Object) 
+* ##### [OpenRTB Converter Object](https://github.com/media-net/openrtb3-converter/wiki/3.-OpenRTB-Converter-Object) 
 * ##### [Config](https://github.com/media-net/openrtb3-converter/wiki/Config)
 * ##### [Enhance API](https://github.com/media-net/openrtb3-converter/wiki/Enhance-Api)
 * ##### [Convert API](https://github.com/media-net/openrtb3-converter/wiki/Convert-Api)
