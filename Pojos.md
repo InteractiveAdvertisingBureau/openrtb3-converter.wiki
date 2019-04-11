@@ -1,4 +1,4 @@
-The convert and enhance apis expect object instances of for and to classes to be passed as parameters. The library has defined a set of pojo classes which are representations of IAB 2.X and 3.0 nomenclature and fields. Each of the objects can be created using no argument constructors and values can be set via simple setters. 
+The convert and enhance apis expect object instances of source and destination classes to be passed as parameters. The library has defined a set of pojo classes which are representations of IAB 2.X and 3.0 nomenclature and fields. Each of the objects can be created using no argument constructors and values can be set via simple setters. 
 
 ```java
 //OpenRTB 3.0 bid request example:
