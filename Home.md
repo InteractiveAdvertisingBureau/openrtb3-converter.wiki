@@ -34,8 +34,7 @@ Note*: For conversion to/from version 2.3/2.4, please see section: [link](https:
 
 #### Sample Request Conversions -
 
-##### Request 3.0
-```
+<details><summary> Request 3.0 Json
 {
   "openrtb": {
     "ver": "3.0",
@@ -480,7 +479,7 @@ Note*: For conversion to/from version 2.3/2.4, please see section: [link](https:
     }
   }
 }
-```
+</details>
 ##### Request 2.5
 ```
 {
