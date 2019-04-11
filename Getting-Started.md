@@ -1,3 +1,5 @@
+The below snippet shows how to get started with using the library.
+
 ```java
 Config config = new Config(); // create config object & fill in the necessary fields
 
