@@ -7,4 +7,4 @@
 * ##### [Convert Api](https://github.com/media-net/openrtb3-converter/wiki/Convert-Api)
 * ##### [Overriding Config](https://github.com/media-net/openrtb3-converter/wiki/Overriding-Config)
 * ##### [Overriding Converters](https://github.com/media-net/openrtb3-converter/wiki/Overriding-Converters)
-* ##### [OpenRtb-version-2.3-2.4-support](https://github.com/media-net/openrtb3-converter/wiki/OpenRtb-version-2.3-2.4-support)
+* ##### [OpenRtb-v2.3-v2.4-support](https://github.com/media-net/openrtb3-converter/wiki/OpenRtb-version-2.3-2.4-support)
