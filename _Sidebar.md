@@ -8,3 +8,4 @@
 * ##### [Overriding Config](https://github.com/media-net/openrtb3-converter/wiki/6.-Overriding-Config)
 * ##### [Overriding Converters](https://github.com/media-net/openrtb3-converter/wiki/7.-Overriding-Converters)
 * ##### [OpenRTB v2.4 and v2.3 support](https://github.com/media-net/openrtb3-converter/wiki/8.-OpenRtb-version-2.4-and-2.3-support)
+* ##### [Exception Handling] 
