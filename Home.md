@@ -56,10 +56,10 @@ Note*: For conversion to/from version 2.3/2.4, please see section: [link](https:
 
 #### Sample Request Conversions -
 
-Sample 3.0 Request - [link](https://github.com/media-net/openrtb3-converter/blob/master/examples/request30.json)
+Sample 3.0 Request - [link](https://github.com/media-net/openrtb3-converter/blob/master/converter-example/src/main/resources/examples/request30.json)
 
-Converted 2.5 Request - [link](https://github.com/media-net/openrtb3-converter/blob/master/examples/request25.json)
+Converted 2.5 Request - [link](https://github.com/media-net/openrtb3-converter/blob/master/converter-example/src/main/resources/examples/request25.json)
 
-Sample 3.0 Response - [link](https://github.com/media-net/openrtb3-converter/blob/master/examples/response3.json)
+Sample 3.0 Response - [link](https://github.com/media-net/openrtb3-converter/blob/master/converter-example/src/main/resources/examples/response3.json)
 
-Converted 2.5 Response - [link](https://github.com/media-net/openrtb3-converter/blob/master/examples/response25.json)
+Converted 2.5 Response - [link](https://github.com/media-net/openrtb3-converter/blob/master/converter-example/src/main/resources/examples/response25.json)
