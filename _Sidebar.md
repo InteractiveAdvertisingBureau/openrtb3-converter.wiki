@@ -1,5 +1,5 @@
 ## Table Of Contents  
-* ##### [Getting Started](https://github.com/media-net/openrtb3-converter/wiki/-Home)
+* ##### [Getting Started](https://github.com/media-net/openrtb3-converter/wiki/Home)
 * ##### [POJOs](https://github.com/media-net/openrtb3-converter/wiki/1.-POJOs)
 * ##### [OpenRTB Converter Object](https://github.com/media-net/openrtb3-converter/wiki/2.-OpenRTB-Converter-Object) 
 * ##### [Config](https://github.com/media-net/openrtb3-converter/wiki/3.-Config)
