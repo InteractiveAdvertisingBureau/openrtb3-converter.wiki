@@ -1,27 +1,5 @@
 ## Getting Started
 
-We are already in the process of registering the library as maven repository. Till that time, the below can be used.
-
-Steps to use converter-core module:
-
-- In your project's pom, add the following dependency:
-
-```java
-<dependency>
-   	<groupId>net.media.open-rtb-converter</groupId>
-	<artifactId>converter-core</artifactId>
-	<version>1.2.1</version>
-</dependency>
-```
-
-- Now all you need is to have its jar in your local maven repo 
-
-- Clone the openrtb3-coverter project (https://github.com/media-net/openrtb3-converter)
-
-- Build it using maven on your system - "mvn clean install"
-
-- This will automatically add the jar to your local maven repo
-
 The below snippet shows how to get started with using the library.
 
 ```java
