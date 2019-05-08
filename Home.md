@@ -29,7 +29,7 @@ catch (OpenRtbException e) {
 
 ```
 
-Note*: For conversion to/from version 2.3/2.4, please see section: [link](https://github.com/media-net/openrtb3-converter/wiki/8.-OpenRtb-version-2.4-and-2.3-support)
+Note*: For conversion to/from version 2.3/2.4, please see section: [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/wiki/8.-OpenRtb-version-2.4-and-2.3-support)
 ***
 
 #### Converter-example
