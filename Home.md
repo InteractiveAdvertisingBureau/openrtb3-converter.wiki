@@ -41,6 +41,6 @@ Sample 3.0 Request - [link](https://github.com/InteractiveAdvertisingBureau/open
 
 Converted 2.5 Request - [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/tree/master/converter-example/src/main/resources/examples/request25.json)
 
-Sample 3.0 Response - [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/tree/master/converter-example/src/main/resources/examples/response3.json)
+Sample 3.0 Response - [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/tree/master/converter-example/src/main/resources/examples/response30.json)
 
 Converted 2.5 Response - [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/tree/master/converter-example/src/main/resources/examples/response25.json)
