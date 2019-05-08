@@ -37,10 +37,10 @@ For quick bootstrapping, one can deploy the converter-example jar and use it to 
 
 #### Sample Request Conversions -
 
-Sample 3.0 Request - [link](https://github.com/media-net/InteractiveAdvertisingBureau/blob/master/converter-example/src/main/resources/examples/request30.json)
+Sample 3.0 Request - [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/tree/master/converter-example/src/main/resources/examples/request30.json)
 
-Converted 2.5 Request - [link](https://github.com/media-net/InteractiveAdvertisingBureau/blob/master/converter-example/src/main/resources/examples/request25.json)
+Converted 2.5 Request - [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/tree/master/converter-example/src/main/resources/examples/request25.json)
 
-Sample 3.0 Response - [link](https://github.com/media-net/InteractiveAdvertisingBureau/blob/master/converter-example/src/main/resources/examples/response3.json)
+Sample 3.0 Response - [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/tree/master/converter-example/src/main/resources/examples/response3.json)
 
-Converted 2.5 Response - [link](https://github.com/media-net/InteractiveAdvertisingBureau/blob/master/converter-example/src/main/resources/examples/response25.json)
+Converted 2.5 Response - [link](https://github.com/InteractiveAdvertisingBureau/openrtb3-converter/tree/master/converter-example/src/main/resources/examples/response25.json)
